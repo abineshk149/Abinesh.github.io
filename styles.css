@@ -166,3 +166,20 @@ h1 { font-size: clamp(3.5rem, 13vw, 9rem); letter-spacing: -.03em; margin: 12px 
   .js .reveal { opacity: 1; transform: none; transition: none; }
   .menu-toggle span { transition: none; }
 }
+/* Dark theme fixes */
+:root { color-scheme: dark; }
+
+/* Buttons and skip link */
+.skip-link { color: var(--bg); }
+.button { color: var(--bg); }
+.button:hover { color: var(--bg); }
+.button-ghost { color: var(--ink); }
+.button-ghost:hover { color: var(--bg); }
+
+/* Contact and footer */
+.contact { background: var(--paper); color: var(--ink); border-top: 1px solid var(--line); }
+.contact h2 + p { color: var(--muted); }
+.contact-list span { color: var(--muted); }
+.footer-bottom { color: var(--muted); }
+.contact-list { border-color: var(--line); }
+.contact-list li { border-color: var(--line); }
