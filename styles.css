@@ -1,12 +1,12 @@
 :root {
---bg: #15131c;
-  --paper: #1f1c29;
-  --ink: #f1eef8;
-  --muted: #b3adc4;
-  --line: #363145;
-  --accent: #8f78d1;
-  --accent-deep: #c3b2f0;
-  --accent-soft: #2b2540;
+--bg: #f3ede3;
+  --paper: #faf6ef;
+  --ink: #2a241d;
+  --muted: #665c50;
+  --line: #ded4c4;
+  --accent: #d9a688;
+  --accent-deep: #94492b;
+  --accent-soft: #eddfd0;
   --serif: "Fraunces", Georgia, serif;
   --sans: "Inter", system-ui, -apple-system, sans-serif;
   --header: 72px;
