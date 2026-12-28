@@ -1,12 +1,12 @@
 :root {
-  --bg: #faf9fc;
-  --paper: #ffffff;
-  --ink: #221d2e;
-  --muted: #625c70;
-  --line: #e4dfee;
-  --accent: #b9a7e8;       /* lavender: fills and decoration */
-  --accent-deep: #5f4aa0;  /* darker lavender: readable text */
-  --accent-soft: #eee9fa;
+--bg: #15131c;
+  --paper: #1f1c29;
+  --ink: #f1eef8;
+  --muted: #b3adc4;
+  --line: #363145;
+  --accent: #8f78d1;
+  --accent-deep: #c3b2f0;
+  --accent-soft: #2b2540;
   --serif: "Fraunces", Georgia, serif;
   --sans: "Inter", system-ui, -apple-system, sans-serif;
   --header: 72px;
