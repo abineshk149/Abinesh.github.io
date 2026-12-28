@@ -167,7 +167,7 @@ h1 { font-size: clamp(3.5rem, 13vw, 9rem); letter-spacing: -.03em; margin: 12px 
   .menu-toggle span { transition: none; }
 }
 /* Dark theme fixes */
-:root { color-scheme: dark; }
+:root { color-scheme: light; }
 
 /* Buttons and skip link */
 .skip-link { color: var(--bg); }
